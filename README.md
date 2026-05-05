@@ -1,53 +1,50 @@
-MOA Interactive Sales Deck
-A high-performance, cinematic interactive sales deck designed for the Mall of America (MOA). Built with a focus on premium user experience, smooth motion design, and high-fidelity visual storytelling.
+# MOA | Cinematic Interactive Experience
 
-🚀 Live Demo
-https://moa-sales-deck-delta.vercel.app
+A high-performance, immersive digital sales deck engineered for the **Mall of America (MOA)**. This project redefines traditional presentations by merging cinematic storytelling with modern web technologies to create a "living" brand narrative.
 
+## 🔗 Live Experience
+**[Launch Live Demo](https://moa-sales-deck-delta.vercel.app)**
 
-✨ Key Features
-Cinematic Hero Experience: Features a 4K optimized video background to immediately immerse the viewer in the MOA atmosphere.
+---
 
-Scroll-Triggered Animations: Utilizes Framer Motion for fluid transitions and "reveal on scroll" effects.
+## 💎 Core Value Propositions
 
-Data Visualization: Interactive sections highlighting mall footfall and retail statistics.
+*   **Cinematic Immersion:** Leveraging 4K-optimized video textures to provide an immediate, high-fidelity atmosphere upon entry.
+*   **Dynamic Motion Narrative:** Integrated **Framer Motion** to orchestrate complex scroll-synchronized transitions, transforming a static deck into a guided exploration.
+*   **Interactive Analytics:** Visualized mall footfall and retail data through engaging, interactive components that simplify complex statistics.
+*   **Performance-First Architecture:** Built on the **Next.js 15 App Router**, ensuring rapid delivery and SEO readiness without compromising on heavy media assets.
 
-Responsive Architecture: Fully optimized for high-end desktop displays and mobile devices.
+---
 
-Modern Tech Stack: Built on Next.js 15 for industry-standard performance and SEO optimization.
+## 🛠️ The Technology Suite
 
-🛠️ Tech Stack
-Framework: Next.js 15 (App Router)
+| Layer | Technology |
+| :--- | :--- |
+| **Core Framework** | Next.js 15 (React) |
+| **Styling Engine** | Tailwind CSS |
+| **Motion Physics** | Framer Motion |
+| **Iconography** | Lucide React |
+| **Edge Hosting** | Vercel |
 
-Styling: Tailwind CSS
+---
 
-Animations: Framer Motion
+## 🎨 Engineering & Design Philosophy
 
-Icons: Lucide React
+### **The "Dark Room" Strategy**
+The UI utilizes a deep, neutral palette to act as a "dark room," allowing the vibrant photography and high-definition video assets of the Mall of America to become the primary focal point of the user’s attention.
 
-Deployment: Vercel
+### **Media Orchestration**
+Managing large-scale video assets (~100MB) required a strategic loading architecture. By utilizing specific asset-loading priorities and pre-fetching, the core interface remains highly responsive even while high-resolution media buffers in the background.
 
-📦 Installation & Setup
-Clone the repository:
+### **Beyond the Slide**
+By replacing static slides with a continuous, interactive scroll, the experience encourages "active participation," increasing user retention and engagement with the mall's key value propositions.
 
-Bash
-git clone https://github.com/prathyu2697/moa-sales-deck.git
-cd moa-sales-deck
-Install dependencies:
+---
 
-Bash
-npm install
-Run the development server:
+## 🚀 Deployment & Integrity
 
-Bash
-   npm run dev
-Build for production:
+This project is architected as a standalone **Next.js 15** application, optimized for modern browser environments.
+*   **CI/CD:** Integrated with Vercel for continuous integration and automated edge deployments.
+*   **Asset Management:** High-fidelity assets are served with optimized caching headers to ensure a smooth playback experience globally.
 
-Bash
-npm run build
-🎨 Design Decisions
-Premium Aesthetic: Used a dark-themed UI to allow vibrant mall photography and cinematic video assets to stand out.
-
-Performance Optimization: Large video assets (~100MB) are served with specific loading priorities to ensure the core UI remains interactive while high-res media buffers.
-
-Engagement: Instead of a static deck, the interactive nature encourages the user to "explore" the mall's value proposition through movement.
+---
