@@ -1,36 +1,53 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+MOA Interactive Sales Deck
+A high-performance, cinematic interactive sales deck designed for the Mall of America (MOA). Built with a focus on premium user experience, smooth motion design, and high-fidelity visual storytelling.
 
-## Getting Started
+🚀 Live Demo
+https://moa-sales-deck-delta.vercel.app
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+✨ Key Features
+Cinematic Hero Experience: Features a 4K optimized video background to immediately immerse the viewer in the MOA atmosphere.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Scroll-Triggered Animations: Utilizes Framer Motion for fluid transitions and "reveal on scroll" effects.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Data Visualization: Interactive sections highlighting mall footfall and retail statistics.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Responsive Architecture: Fully optimized for high-end desktop displays and mobile devices.
 
-## Learn More
+Modern Tech Stack: Built on Next.js 15 for industry-standard performance and SEO optimization.
 
-To learn more about Next.js, take a look at the following resources:
+🛠️ Tech Stack
+Framework: Next.js 15 (App Router)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Styling: Tailwind CSS
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Animations: Framer Motion
 
-## Deploy on Vercel
+Icons: Lucide React
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Deployment: Vercel
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+📦 Installation & Setup
+Clone the repository:
+
+Bash
+git clone https://github.com/prathyu2697/moa-sales-deck.git
+cd moa-sales-deck
+Install dependencies:
+
+Bash
+npm install
+Run the development server:
+
+Bash
+   npm run dev
+Build for production:
+
+Bash
+npm run build
+🎨 Design Decisions
+Premium Aesthetic: Used a dark-themed UI to allow vibrant mall photography and cinematic video assets to stand out.
+
+Performance Optimization: Large video assets (~100MB) are served with specific loading priorities to ensure the core UI remains interactive while high-res media buffers.
+
+Engagement: Instead of a static deck, the interactive nature encourages the user to "explore" the mall's value proposition through movement.
